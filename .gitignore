@@ -1,0 +1,21 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node / React / Flutter
+node_modules/
+build/
+dist/
+.expo/
+
+# VS Code
+.vscode/
+
+# Environment / Secrets
+.env
+
+# Logs
+*.log
